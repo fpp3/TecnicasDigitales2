@@ -1,0 +1,23 @@
+// ==============================================================================
+// File: top.sv
+// Description: Top-level system integrating ARM core, imem, and dmem
+// Author: Tecnicas Digitales II - UTN FRC
+// Reference: Digital Design and Computer Architecture (ARM Edition) - Harris & Harris
+// ==============================================================================
+
+`timescale 1ns/1ps
+
+module top(
+    input  logic        clk, reset,
+    output logic [31:0] WriteData, DataAdr,
+    output logic        MemWrite
+);
+
+  logic [31:0] PC, Instr, ReadData;
+
+  // Instantiate processor and memories
+  arm   arm(clk, reset, PC, Instr, MemWrite, DataAdr, WriteData, ReadData);
+  imem  imem(PC, Instr);
+  dmem  dmem(clk, MemWrite, DataAdr, WriteData, ReadData);
+
+endmodule

@@ -1,0 +1,27 @@
+El trabajo práctico está basado en un ejercicio propuesto por el autor del libro Digital Design and Computer Architecture - ARM Edition de Harris & Harris utilizado en la materia.
+El ejercicio de referencia se encuentra a continuación para poder bajarlo y leerlo, el cambio propuesto por la cátedra a ese ejercicio se resume en los siguientes puntos.
+
+    Igual que el ejercicio de referencia, se propone generar un proyecto en la herramienta de HDL (en nuestro caso Quartus) utilizando el código detallado en el libro de referencia y que pueden encontrar al finalizar esta propuesta.
+    En el ejercicio se detalla la manera de simularlo y de que manera se puede realizar el Testbench.
+    (corresponde a los puntos 1 y 2 del ejercicio de referencia)
+
+    Agregar la instrucción CMP (instrucción de comparación que no poseía el conjunto reducido de instrucciones y agregar el shifter (se agregan los desplazamientos y rotaciones en las instrucciones de procesamiento de datos).
+    Nota: ambas modificaciones son las sugeridas por el libro y fueron explicadas al finalizar el desarrollo de la Unidad de Control, como shifter se puede utilizar el presentado en el presente capitulo.
+    (Este punto no se piden en el ejercicio de referencia se ubicaría entre el 2 y el 3)
+
+    Finalmente se continua con la propuesta del ejercicio agregando dos instrucciones, pero a diferencia del ejercicio se puede utilizar cualquier instrucción de las faltante en el conjunto reducido, pudiendo seleccionar las propuestas en ejercicio de referencia o por ejemplo las propuesta en el ejercicio 7.3 o 7.4 del libro.
+    (Punto 3 del ejercicio de referencia pero modificado con la opción de seleccionar cualquier par de instrucciones a agregar).
+
+    El ejercicio propone un Testbench de las instrucciones agregadas, esa propuesta de Testbench deberá ser modificada para verificar la correcta ejecución del CMP del shifter y de las otras dos intrucciones agregadas.
+    (Punto 4 del ejercicio de referencia con el agregado del CMP, shifter y la instrucciones propuestas)
+
+Como evidencia, se deberá subir:
+
+    Los fuentes.
+    El resultado de los test como sugiere el ejercicio, consistente en la evoluciones de las diferentes señales y los diagramas del datapath y unidad de control con las modificaciones propuestas.
+
+Página para conversión
+
+Esta página permite realizar la conversión de Ensamblador -> Código Máquina / Código Máquina -> Ensamblador
+
+https://armconverter.com

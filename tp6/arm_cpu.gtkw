@@ -1,0 +1,52 @@
+[*]
+[*] GTKWave Analyzer v3.3.128 (w)1999-2026 BSI
+[*] Wed Dec  2 03:09:19 2026
+[*]
+[dumpfile] "/home/fpp/Documentos/UTN/TecnicasDigitales2/tp6/build/ondas.vcd"
+[dumpfile_mtime] "Wed Dec  2 02:42:02 2026"
+[dumpfile_size] 39755
+[savefile] "/home/fpp/Documentos/UTN/TecnicasDigitales2/tp6/build/arm_cpu.gtkw"
+[timestart] 0
+[size] 1920 987
+[pos] -1 -1
+*-15.795162 340000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] testbench.
+[treeopen] testbench.dut.
+[treeopen] testbench.dut.arm.
+[treeopen] testbench.dut.arm.c.
+[sst_width] 290
+[signals_width] 283
+[sst_expanded] 1
+[sst_vpaned_height] 291
+@28
+testbench.dut.clk
+@24
+testbench.dut.PC[31:0]
+@4022
+^>1 /home/fpp/Documentos/UTN/TecnicasDigitales2/tp6/asm/arm_disasm_filter.py
+testbench.dut.Instr[31:0]
+@28
+testbench.dut.arm.c.cl.CondEx
+testbench.dut.arm.c.cl.NoWrite
+testbench.dut.arm.c.cl.MemWrite
+testbench.dut.arm.RegWrite
+@29
+testbench.dut.arm.c.cl.PCSrc
+@22
+testbench.dut.DataAdr[31:0]
+testbench.dut.ReadData[31:0]
+testbench.dut.WriteData[31:0]
+@28
+testbench.dut.arm.c.ALUFlags[3:0]
+testbench.dut.arm.c.cl.Flags[3:0]
+@24
+testbench.dut.arm.dp.rf.ra1[3:0]
+testbench.dut.arm.dp.rf.rd1[31:0]
+testbench.dut.arm.dp.rf.ra2[3:0]
+testbench.dut.arm.dp.rf.rd2[31:0]
+@22
+testbench.dut.arm.dp.rf.wa3[3:0]
+@24
+testbench.dut.arm.dp.rf.wd3[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
